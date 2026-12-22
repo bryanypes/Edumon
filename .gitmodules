@@ -1,6 +1,6 @@
 [submodule "Backend"]
 	path = Backend
-	url = https://github.com/BryanDYepes/Backend-Edumon.git
+	url = https://github.com/bryanypes/Backend-Edumon.git
 	branch = master
 [submodule "Frontend"]
 	path = Frontend

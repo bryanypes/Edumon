@@ -16,7 +16,7 @@ En una copia obtenida con `git archive` el commit y la fecha aparecen completos;
 
 | Carpeta | Contenido |
 | --- | --- |
-| `Backend/` | API REST (Node.js, Express, MongoDB). [Repositorio](https://github.com/BryanDYepes/Backend-Edumon) |
+| `Backend/` | API REST (Node.js, Express, MongoDB). [Repositorio](https://github.com/bryanypes/Backend-Edumon) |
 | `Frontend/` | Aplicación web (React, Vite). [Repositorio](https://github.com/vXro1/EDUMON-WEB-) |
 | `Dockerfile`, `docker-compose.yml`, `docker/` | Imagen única con nginx (web), backend y MongoDB |
 
